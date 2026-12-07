@@ -1,0 +1,19 @@
+BLOODCONNECT — START HERE
+
+1. Extract the BloodConnect folder.
+2. Open it in VS Code.
+3. In PowerShell:
+   py -3.12 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install -r requirements.txt
+   $env:ADMIN_USERNAME = "admin"
+   $env:ADMIN_PASSWORD = "Choose-A-Strong-Local-Password"
+   python app.py
+4. Open http://127.0.0.1:5000
+
+For Vercel, import the GitHub repository. Configure DATABASE_URL (managed
+PostgreSQL), SECRET_KEY, ADMIN_USERNAME and ADMIN_PASSWORD_HASH in Vercel
+Environment Variables before accepting real donor records. See README.md.
+
+The original blood_donor.db is intentionally not included in this package.
+The old command-line source is retained under legacy_terminal/.

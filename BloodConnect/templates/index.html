@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% block title %}A little help can mean everything{% endblock %}
+{% block content %}
+<section class="hero-section">
+  <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> A COMMUNITY THAT SHOWS UP</div>
+      <h1>Give someone<br>another <em>tomorrow.</em></h1>
+      <p class="hero-lead">A thoughtful donor network that brings willing people and those searching for help a little closer together.</p>
+      <div class="hero-actions"><a class="btn btn-white" href="{{ url_for('donors') }}">Find a donor <span aria-hidden="true">↗</span></a><a class="btn btn-ghost-light" href="{{ url_for('register') }}">Register as a donor</a></div>
+      <div class="hero-trust"><span class="trust-avatars"><i>O+</i><i>A−</i><i>B+</i></span><span><strong>Start with your community</strong><small>Search opted-in donor listings by group and city</small></span></div>
+    </div>
+    <div class="hero-art-wrap">
+      <div class="hero-art-card">
+        <div class="art-top"><span>THE POWER OF GIVING</span><span class="art-live"><i></i> COMMUNITY</span></div>
+        <div class="hero-illustration">
+          <svg viewBox="0 0 520 430" role="img" aria-label="Abstract illustration of a red blood drop and caring hands">
+            <defs><linearGradient id="drop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fa6a73"/><stop offset="1" stop-color="#9f1532"/></linearGradient><linearGradient id="hand" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe1d7"/><stop offset="1" stop-color="#e9a99e"/></linearGradient></defs>
+            <circle cx="260" cy="208" r="172" fill="#fff" opacity=".07"/><circle cx="260" cy="208" r="133" fill="#fff" opacity=".055"/>
+            <path d="M260 61C231 106 174 166 174 226a86 86 0 0 0 172 0c0-60-57-120-86-165Z" fill="url(#drop)"/>
+            <path d="M215 222c7 34 26 52 54 58" fill="none" stroke="#ffd2cf" stroke-width="12" stroke-linecap="round" opacity=".78"/>
+            <path d="M89 324c35-53 72-79 111-80 24-1 35 17 26 33l-28 40 49-25c29-15 48 12 28 32l-65 57H115c-27 0-42-31-26-57Z" fill="url(#hand)"/>
+            <path d="M431 324c-35-53-72-79-111-80-24-1-35 17-26 33l28 40-49-25c-29-15-48 12-28 32l65 57h95c27 0 42-31 26-57Z" fill="url(#hand)"/>
+            <path d="M204 351c29 23 83 23 112 0" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".65"/>
+            <circle cx="105" cy="120" r="7" fill="#ffb2ae"/><circle cx="421" cy="144" r="5" fill="#ffb2ae"/><circle cx="386" cy="68" r="3" fill="#fff"/><path d="M105 89v20M95 99h20" stroke="#ffd8d5" stroke-width="2" stroke-linecap="round"/><path d="M414 191v16m-8-8h16" stroke="#ffd8d5" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="art-bottom"><span class="art-icon">✦</span><span><strong>One community. Many lifelines.</strong><small>Find support close to home.</small></span><span class="art-arrow">↗</span></div>
+      </div>
+      <div class="floating-note"><span class="floating-icon">♥</span><span><strong>Be someone's reason</strong><small>to keep hoping.</small></span></div>
+      <div class="floating-stamp"><span>GIVE</span><b>·</b><span>HOPE</span><b>·</b><span>LIVE</span></div>
+    </div>
+  </div>
+  <div class="hero-bottom-rule"></div>
+</section>
+
+<section class="stat-strip"><div class="container stats-grid"><div class="stat-intro"><span class="eyebrow">OUR NETWORK</span><h2>Small actions.<br><em>Real impact.</em></h2></div><div class="stat-item"><strong>{{ stats.total }}</strong><span>Registered donors</span><small>Across the network</small></div><div class="stat-item"><strong>{{ stats.available }}</strong><span>Marked available</span><small>Availability is self-reported</small></div><div class="stat-item"><strong>{{ stats.public }}</strong><span>Public listings</span><small>Shared with donor consent</small></div></div></section>
+
+<section class="section section-soft"><div class="container">
+  <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> HOW WE HELP</div><h2>A simpler way to<br><em>connect with care.</em></h2></div><p>Search with a little more clarity, register with a little more confidence, and keep personal information protected along the way.</p></div>
+  <div class="feature-grid">
+    <a class="feature-card" href="{{ url_for('donors') }}"><span class="feature-number">01 / DISCOVER</span><span class="feature-icon icon-red">⌕</span><h3>Find a donor</h3><p>Filter opted-in donor listings by blood group and city. Public listings never display private contact details.</p><span class="feature-link">Explore donor listings <b>↗</b></span></a>
+    <a class="feature-card" href="{{ url_for('register') }}"><span class="feature-number">02 / CONTRIBUTE</span><span class="feature-icon icon-rose">＋</span><h3>Become a donor</h3><p>Share your donor details and choose whether your first name, blood group and city appear in public search.</p><span class="feature-link">Join the network <b>↗</b></span></a>
+    <a class="feature-card" href="{{ url_for('compatibility') }}"><span class="feature-number">03 / UNDERSTAND</span><span class="feature-icon icon-peach">✳</span><h3>Check compatibility</h3><p>Use a simplified red blood cell reference to see which donor groups may be compatible with a recipient group.</p><span class="feature-link">Check blood groups <b>↗</b></span></a>
+  </div>
+</div></section>
+
+<section class="section blood-section"><div class="container blood-layout"><div><div class="eyebrow"><span class="eyebrow-line"></span> KNOW YOUR GROUPS</div><h2>Every blood group<br>has a <em>place here.</em></h2><p class="section-lead">Explore the registered donor mix in this network. These counts are based on stored registrations, not hospital blood inventory.</p><a href="{{ url_for('donors') }}" class="text-link">Browse available listings <b>↗</b></a></div><div class="blood-group-grid">{% for group in ['O-','O+','A-','A+','B-','B+','AB-','AB+'] %}<a href="{{ url_for('donors', blood_group=group) }}" class="blood-group-card"><span class="blood-drop-mini">♥</span><strong>{{ group }}</strong><small>{{ group_counts.get(group, 0) }} registered</small></a>{% endfor %}</div></div></section>
+
+<section class="cta-section"><div class="container cta-inner"><div><span class="eyebrow eyebrow-light">YOUR NEXT STEP MATTERS</span><h2>Someone out there<br>could use a <em>helping hand.</em></h2></div><a class="btn btn-white" href="{{ url_for('register') }}">Become a donor <span>↗</span></a></div></section>
+<section class="container safety-note"><span class="safety-icon">i</span><p><strong>A note on safe transfusion.</strong> Blood group compatibility shown here is a simplified educational reference. It does not replace medical assessment, blood-bank testing, cross-matching or professional transfusion decisions.</p></section>
+{% endblock %}
